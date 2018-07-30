@@ -49,4 +49,4 @@
 
 - **json-data.service** consists of services to fetch data regarding locations, centers, languages etc. 
 
-
+#### Main package.json file, app-routing.module (appropriate routs), candidate.module, tslint and tsconfig files.
