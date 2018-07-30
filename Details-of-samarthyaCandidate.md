@@ -19,4 +19,16 @@
 ##### loginComponent 
 - contains includes candidate-register(Registration form for candidate), forgot-password (forgot password UI), login (Candidate login UI), login-footer (login page footer), login-header( login page header), password-reset(password-reset UI), verify-email (email verification step UI).
 
-#####
+##### profileSectionForm
+- this directory consists of all the sections that are available in the candidate portal to collect any and every information regarding the candidate and together constitute the home page of the portal
+- jobPreferenceForm collects all information on what kind of job is the candidate looking for
+- personalInfoForm collects all information on the candidate, all the personal information
+- placementHistoryForm collects all information on the history of placements that the candidate has undergone till then and did he/she accept it and many other details
+- projectsForm collects information on all the projects a candidate has done over the undergraduate and postgraduate degrees which might help the employer to know more about the candidate
+- qualificationForm collects all information on candidates's UG and PG degrees for eg. which university and from which year to which year
+- skillsDialogForm helps to add the skills the candidate has acquired 
+- summaryForm collects what a candidate wants to say about himself/herself another way of "tell me something about yourself" question generally asked during placement interviews.
+- workExperienceForm collects information on where all the candidate has worked before and on what technologies and with how many years of experience
+
+####  
+
